@@ -35,7 +35,7 @@ To develop an explainable and adaptive cyber threat intelligence system that hel
 - `module_4/` – Dashboard and performance evaluation
 - `cyber threat intelligence dataset/` – Dataset files
 
-How to Run the Project
+## How to Run the Project
 
 1. Clone the Repository
 
