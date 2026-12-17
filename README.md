@@ -16,39 +16,15 @@ To develop an explainable and adaptive cyber threat intelligence system that hel
 4. **CTI Dashboard and Performance Evaluation** – Displays threat analysis results and model performance.
 
 ## Technologies Used
-Frontend
-
-React.js
-
-HTML5
-
-CSS3
-
-JavaScript
-
-Backend
-
-Python
-
-Flask
-
-Flask REST API
-
-Deep Learning and Explainable AI
-
-BiLSTM
-
-SHAP
-
-LIME
-
-Development Tools
-
-Visual Studio Code
-
-Git
-
-GitHub
+- Python
+- Flask
+- React.js
+- HTML
+- CSS
+- JavaScript
+- BiLSTM
+- SHAP
+- LIME
 
 ## Project Structure
 - `app.py` – Main application file
