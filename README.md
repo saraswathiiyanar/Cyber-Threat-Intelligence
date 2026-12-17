@@ -35,7 +35,34 @@ To develop an explainable and adaptive cyber threat intelligence system that hel
 - `module_4/` – Dashboard and performance evaluation
 - `cyber threat intelligence dataset/` – Dataset files
 
-end Application
+How to Run the Project
+
+1. Clone the Repository
+
+git clone https://github.com/saraswathiiyanar/Cyber-Threat-Intelligence.git
+cd Cyber-Threat-Intelligence
+
+2. Create and Activate Virtual Environment
+
+python -m venv venv
+
+For Windows:
+
+venv\Scripts\activate
+
+3. Install Required Dependencies
+
+Install the packages listed in the project's requirements file:
+
+pip install -r requirements.txt
+
+4. Run the Backend Application
+
+Run the Flask application from the project root folder:
+
+python app.py
+
+5. Run the Frontend Application
 
 Open another terminal and navigate to the frontend folder:
 
