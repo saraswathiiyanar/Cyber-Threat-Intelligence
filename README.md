@@ -37,12 +37,12 @@ To develop an explainable and adaptive cyber threat intelligence system that hel
 
 ## How to Run the Project
 
-1. Clone the Repository
+## 1. Clone the Repository
 
 git clone https://github.com/saraswathiiyanar/Cyber-Threat-Intelligence.git
 cd Cyber-Threat-Intelligence
 
-2. Create and Activate Virtual Environment
+## 2. Create and Activate Virtual Environment
 
 python -m venv venv
 
@@ -50,19 +50,19 @@ For Windows:
 
 venv\Scripts\activate
 
-3. Install Required Dependencies
+## 3. Install Required Dependencies
 
 Install the packages listed in the project's requirements file:
 
 pip install -r requirements.txt
 
-4. Run the Backend Application
+## 4. Run the Backend Application
 
 Run the Flask application from the project root folder:
 
 python app.py
 
-5. Run the Frontend Application
+## 5. Run the Frontend Application
 
 Open another terminal and navigate to the frontend folder:
 
@@ -76,13 +76,13 @@ Start the frontend:
 
 npm run dev
 
-6. Open the Application
+## 6. Open the Application
 
 After starting both servers, open the frontend URL displayed in the terminal, usually:
 
 http://localhost:5173
 
-Author
+## Author
 
 Saraswathi I
 
