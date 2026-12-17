@@ -1,0 +1,17 @@
+{
+    "total_predictions": 4,
+    "confirmed_threats": 0,
+    "low_confidence_cases": 4,
+    "threats": {
+        "SHA1": {
+            "count": 1,
+            "last_confidence": 0.3166,
+            "last_updated": "2026-09-29 17:59:14"
+        },
+        "FILEPATH": {
+            "count": 3,
+            "last_confidence": 0.2581,
+            "last_updated": "2026-10-21 20:05:39"
+        }
+    }
+}
