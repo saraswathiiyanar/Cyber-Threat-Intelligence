@@ -35,21 +35,32 @@ To develop an explainable and adaptive cyber threat intelligence system that hel
 - `module_4/` – Dashboard and performance evaluation
 - `cyber threat intelligence dataset/` – Dataset files
 
-## How to Run
+end Application
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/saraswathiiyanar/Cyber-Threat-Intelligence.git
-   ```
+Open another terminal and navigate to the frontend folder:
 
-2. Open the project folder.
+cd frontend
 
-3. Install the required Python packages:
-   ```bash
-   pip install -r requirements.txt
-   ```
+Install frontend dependencies:
 
-4. Run the Flask application:
-   ```bash
-   python app.py
-   ```
+npm install
+
+Start the frontend:
+
+npm run dev
+
+6. Open the Application
+
+After starting both servers, open the frontend URL displayed in the terminal, usually:
+
+http://localhost:5173
+
+Author
+
+Saraswathi I
+
+B.Tech Information Technology Student
+
+GitHub: https://github.com/saraswathiiyanar
+
+LinkedIn: https://www.linkedin.com/in/saraswathi-i-956843359
